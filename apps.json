@@ -12,6 +12,15 @@
       "tintColor": "#111111",
       "versions": [
         {
+          "version": "1.16.2",
+          "buildVersion": "45",
+          "date": "2026-11-27",
+          "size": 1781528,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.16.2/Planner.ipa",
+          "localizedDescription": "앱을 열거나 당겨서 새로 고칠 때 구글 등 서버 캘린더를 바로 동기화하도록 요청 (1.16.2)",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.16.1",
           "buildVersion": "44",
           "date": "2026-11-27",
@@ -30,11 +39,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.16.1",
+      "version": "1.16.2",
       "versionDate": "2026-11-27",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.16.1/Planner.ipa",
-      "size": 1788927,
-      "versionDescription": "한눈에 위젯: 달력형은 할일 위·일정 아래로, 2주형은 위에 2주 달력만 두고 할일 뺌 (1.16.1)"
+      "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.16.2/Planner.ipa",
+      "size": 1781528,
+      "versionDescription": "앱을 열거나 당겨서 새로 고칠 때 구글 등 서버 캘린더를 바로 동기화하도록 요청 (1.16.2)"
     }
   ]
 }

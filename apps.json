@@ -12,6 +12,15 @@
       "tintColor": "#111111",
       "versions": [
         {
+          "version": "1.17.0",
+          "buildVersion": "46",
+          "date": "2026-12-03",
+          "size": 1803494,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.17.0/Planner.ipa",
+          "localizedDescription": "할일 간편 추가에 마감일 칩(오늘·내일·주말·다음 주·날짜) (1.17.0)",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.16.2",
           "buildVersion": "45",
           "date": "2026-11-27",
@@ -39,11 +48,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.16.2",
-      "versionDate": "2026-11-27",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.16.2/Planner.ipa",
-      "size": 1781528,
-      "versionDescription": "앱을 열거나 당겨서 새로 고칠 때 구글 등 서버 캘린더를 바로 동기화하도록 요청 (1.16.2)"
+      "version": "1.17.0",
+      "versionDate": "2026-12-03",
+      "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.17.0/Planner.ipa",
+      "size": 1803494,
+      "versionDescription": "할일 간편 추가에 마감일 칩(오늘·내일·주말·다음 주·날짜) (1.17.0)"
     }
   ]
 }

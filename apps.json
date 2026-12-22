@@ -12,6 +12,15 @@
       "tintColor": "#111111",
       "versions": [
         {
+          "version": "1.22.1",
+          "buildVersion": "57",
+          "date": "2026-12-22",
+          "size": 1980645,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.22.1/Planner.ipa",
+          "localizedDescription": "루틴 시작일·요일 기록, 회고 중간 저장, 옮긴 일정의 완료 유지, 백업 안내 보완 (1.22.1)",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.22.0",
           "buildVersion": "56",
           "date": "2026-12-22",
@@ -138,11 +147,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.22.0",
+      "version": "1.22.1",
       "versionDate": "2026-12-22",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.22.0/Planner.ipa",
-      "size": 1963448,
-      "versionDescription": "화면 다듬기: 탭 이름, 캘린더 색 점, 할일 화면 정리 (1.22.0)"
+      "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.22.1/Planner.ipa",
+      "size": 1980645,
+      "versionDescription": "루틴 시작일·요일 기록, 회고 중간 저장, 옮긴 일정의 완료 유지, 백업 안내 보완 (1.22.1)"
     }
   ]
 }

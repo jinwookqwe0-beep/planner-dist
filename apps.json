@@ -12,6 +12,15 @@
       "tintColor": "#111111",
       "versions": [
         {
+          "version": "1.22.0",
+          "buildVersion": "56",
+          "date": "2026-12-22",
+          "size": 1963448,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.22.0/Planner.ipa",
+          "localizedDescription": "화면 다듬기: 탭 이름, 캘린더 색 점, 할일 화면 정리 (1.22.0)",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.21.3",
           "buildVersion": "55",
           "date": "2026-12-17",
@@ -129,11 +138,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.21.3",
-      "versionDate": "2026-12-17",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.21.3/Planner.ipa",
-      "size": 1965874,
-      "versionDescription": "공부 플랜: 받은 시각·실패 이유를 목록 맨 위에 항상 표시"
+      "version": "1.22.0",
+      "versionDate": "2026-12-22",
+      "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.22.0/Planner.ipa",
+      "size": 1963448,
+      "versionDescription": "화면 다듬기: 탭 이름, 캘린더 색 점, 할일 화면 정리 (1.22.0)"
     }
   ]
 }

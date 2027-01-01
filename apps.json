@@ -12,6 +12,15 @@
       "tintColor": "#111111",
       "versions": [
         {
+          "version": "1.28.0",
+          "buildVersion": "65",
+          "date": "2027-01-01",
+          "size": 2941411,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.28.0/Planner.ipa",
+          "localizedDescription": "아이패드 화면과 큰 위젯 추가, 두 기기 기록 맞추기(처음에는 꺼져 있음), 편집과 회고 저장 개선",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.27.0",
           "buildVersion": "62",
           "date": "2027-01-01",
@@ -192,11 +201,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.27.0",
+      "version": "1.28.0",
       "versionDate": "2027-01-01",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.27.0/Planner.ipa",
-      "size": 2448429,
-      "versionDescription": "하루 계획 추가, 끝난 계획 체크, 같은 가게 분류 따르기, 드라이브 연결, 링크 모음 제거, 오류 수정"
+      "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.28.0/Planner.ipa",
+      "size": 2941411,
+      "versionDescription": "아이패드 화면과 큰 위젯 추가, 두 기기 기록 맞추기(처음에는 꺼져 있음), 편집과 회고 저장 개선"
     }
   ]
 }

@@ -12,6 +12,15 @@
       "tintColor": "#111111",
       "versions": [
         {
+          "version": "1.27.0",
+          "buildVersion": "62",
+          "date": "2027-01-01",
+          "size": 2448429,
+          "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.27.0/Planner.ipa",
+          "localizedDescription": "하루 계획 추가, 끝난 계획 체크, 같은 가게 분류 따르기, 드라이브 연결, 링크 모음 제거, 오류 수정",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.26.0",
           "buildVersion": "61",
           "date": "2026-12-22",
@@ -183,11 +192,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.26.0",
-      "versionDate": "2026-12-22",
-      "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.26.0/Planner.ipa",
-      "size": 2470341,
-      "versionDescription": "주간 계획: 상세와 공부 플랜을 드라이브로 주고받음, 고친 것·지운 것 보내기 (1.26.0)"
+      "version": "1.27.0",
+      "versionDate": "2027-01-01",
+      "downloadURL": "https://github.com/jinwookqwe0-beep/planner-dist/releases/download/v1.27.0/Planner.ipa",
+      "size": 2448429,
+      "versionDescription": "하루 계획 추가, 끝난 계획 체크, 같은 가게 분류 따르기, 드라이브 연결, 링크 모음 제거, 오류 수정"
     }
   ]
 }
